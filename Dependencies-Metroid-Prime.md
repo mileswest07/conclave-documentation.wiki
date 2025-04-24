@@ -6,7 +6,7 @@ GCN, 2002
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Metroid Prime upgrades, major bosses, and keys](https://i.imgur.com/bXsUcYx.png)
+![Dependency chart for Metroid Prime upgrades, major bosses, and keys](https://i.imgur.com/A084nro.png)
 
 ## Dependency Maps, by area
 

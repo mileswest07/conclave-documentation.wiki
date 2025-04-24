@@ -6,7 +6,7 @@ GBA, 2002
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Metroid Fusion upgrades and major goals](https://i.imgur.com/NSmCBsV.png)
+![Dependency chart for Metroid Fusion upgrades and major goals](https://i.imgur.com/VUgwVvf.png)
 
 ## Dependency Maps, by area
 

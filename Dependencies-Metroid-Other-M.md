@@ -26,7 +26,7 @@ Wii, 2010
 
 #### Main Entrance
 
-![Sector 3 - Pyrosphere, Main Entrance](https://i.imgur.com/6ib8LHJ.png)
+![Sector 3 - Pyrosphere, Main Entrance](https://i.imgur.com/Wp5ses3.png)
 
 ### Sector 2 - Cryosphere
 

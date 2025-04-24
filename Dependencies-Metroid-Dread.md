@@ -14,25 +14,25 @@ Nintendo Switch, 2021
 
 #### Deepest Cave
 
-![Artaria - Deepest Cave](https://i.imgur.com/weF1B5O.png)
+![Artaria - Deepest Cave](https://i.imgur.com/WarvhRe.png)
 
 #### White Zone
 
-![Artaria - White Zone](https://i.imgur.com/hzbMxYt.png)
+![Artaria - White Zone](https://i.imgur.com/PE3GxcH.png)
 
 #### Red Zone
 
-![Artaria - Red Zone](https://i.imgur.com/VHyYjyn.png)
+![Artaria - Red Zone](https://i.imgur.com/MnwuRiw.png)
 
 #### Frozen
 
-![Artaria (Frozen)](https://i.imgur.com/CZePTN4.png)
+![Artaria (Frozen)](https://i.imgur.com/PDpMuVD.png)
 
 ### Cataris
 
 #### East
 
-![Cataris - East](https://i.imgur.com/ndCsMZM.png)
+![Cataris - East](https://i.imgur.com/VJMDgHg.png)
 
 #### West
 

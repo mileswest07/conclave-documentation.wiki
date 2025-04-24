@@ -6,7 +6,7 @@ GBA, 2004
 
 ## Simplified Dependency Chart
 
-![Dependency chart for Metroid Zero Mission upgrades and major goals](https://i.imgur.com/JF7iGNa.png)
+![Dependency chart for Metroid Zero Mission upgrades and major goals](https://i.imgur.com/uOosOPW.png)
 
 ## Dependency Maps, by area
 
