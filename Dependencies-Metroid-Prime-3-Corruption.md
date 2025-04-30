@@ -18,7 +18,7 @@ Wii, 2007
 
 #### First Visit
 
-![GFS Olympus, first visit](https://i.imgur.com/j2betTe.png)
+![GFS Olympus, first visit](https://i.imgur.com/bIZ37Mb.png)
 
 #### Second Visit
 

@@ -12,7 +12,7 @@ GB, 1991
 
 ### Main Tunnel
 
-![Main Tunnel](https://i.imgur.com/Xm83xUe.png)
+![Main Tunnel](https://i.imgur.com/qpma2EK.png)
 
 ### Area 1
 

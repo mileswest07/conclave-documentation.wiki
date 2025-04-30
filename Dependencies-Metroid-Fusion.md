@@ -12,7 +12,7 @@ GBA, 2002
 
 ### Main Deck
 
-![Main Deck](https://i.imgur.com/evw16RH.png)
+![Main Deck](https://i.imgur.com/nJvLqNg.png)
 
 ### Sector 1 - SRX
 
@@ -28,7 +28,7 @@ GBA, 2002
 
 #### Area 1: Main
 
-![Sector 2 - TRO, Main](https://i.imgur.com/F1CwRfx.png)
+![Sector 2 - TRO, Main](https://i.imgur.com/9RQ2l5v.png)
 
 #### Area 2: Depths
 

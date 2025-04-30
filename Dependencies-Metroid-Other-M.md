@@ -12,7 +12,7 @@ Wii, 2010
 
 ### Main Sector
 
-![Main Sector](https://i.imgur.com/IP3EH7e.png)
+![Main Sector](https://i.imgur.com/Sn35SqZ.png)
 
 ### Sector 1 - Biosphere
 
@@ -26,13 +26,13 @@ Wii, 2010
 
 #### Main Entrance
 
-![Sector 3 - Pyrosphere, Main Entrance](https://i.imgur.com/Wp5ses3.png)
+![Sector 3 - Pyrosphere, Main Entrance](https://i.imgur.com/H5yTs7k.png)
 
 ### Sector 2 - Cryosphere
 
-![Sector 2 - Cryosphere](https://i.imgur.com/QR0avin.png)
+![Sector 2 - Cryosphere](https://i.imgur.com/46lWErU.png)
 
 ### Bioweapon Research Center
 
-![Bioweapon Research Center](https://i.imgur.com/V7Qen6E.png)
+![Bioweapon Research Center](https://i.imgur.com/pQ4gLnJ.png)
 

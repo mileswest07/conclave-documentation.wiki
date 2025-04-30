@@ -16,11 +16,11 @@ Milton Guasti (DoctorM64)
 
 ### Main Tunnel, Research Site, Mining Facility
 
-![Main Tunnel, Research Site, Mining Facility](https://i.imgur.com/bRWduaF.png)
+![Main Tunnel, Research Site, Mining Facility](https://i.imgur.com/RJ4Cr6m.png)
 
 ### Area 1 - Golden Temple
 
-![Area 1 - Golden Temple](https://i.imgur.com/eutB6kz.png)
+![Area 1 - Golden Temple](https://i.imgur.com/pmxe7Yh.png)
 
 ### Area 2 - Hydro Station
 
@@ -36,7 +36,7 @@ Milton Guasti (DoctorM64)
 
 ### Area 5 - Distribution Center
 
-![Area 5 - Distribution Center](https://i.imgur.com/TBFkzAO.png)
+![Area 5 - Distribution Center](https://i.imgur.com/4L0GNK1.png)
 
 ### GFS Thoth
 

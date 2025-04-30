@@ -6,7 +6,7 @@ Nintendo Switch, 2021
 
 ## Simplified Dependency Chart
 
-![Summarized dependency chart for Metroid Dread upgrades, major bosses, and keys](https://i.imgur.com/oOK77gC.png)
+![Summarized dependency chart for Metroid Dread upgrades, major bosses, and keys](https://i.imgur.com/91Moki5.png)
 
 ## Dependency Maps, by area
 
@@ -22,7 +22,7 @@ Nintendo Switch, 2021
 
 #### Red Zone
 
-![Artaria - Red Zone](https://i.imgur.com/MnwuRiw.png)
+![Artaria - Red Zone](https://i.imgur.com/7j2n7aK.png)
 
 #### Frozen
 
