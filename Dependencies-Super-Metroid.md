@@ -28,7 +28,7 @@ SNES, 1994
 
 #### Area 2: Green Brinstar
 
-![Brinstar, Green](https://i.imgur.com/3x9hNPt.png)
+![Brinstar, Green](https://i.imgur.com/jlhF68W.png)
 
 #### Area 3: Red Brinstar
 
