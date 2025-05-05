@@ -6,27 +6,27 @@ NES, 1986
 
 ## Simplified Dependency Chart
 
-![Dependency chart for NES Metroid upgrades and major bosses](https://i.imgur.com/qiPmLyq.png)
+![Dependency chart for NES Metroid upgrades and major bosses](https://i.imgur.com/asIUtYu.png)
 
 ## Dependency Maps, by area
 
 ### Brinstar
 
-![Brinstar](https://i.imgur.com/gkk1Xqz.png)
+![Brinstar](https://i.imgur.com/GnxaREt.png)
 
 ### Norfair
 
-![Norfair](https://i.imgur.com/gE75ZhA.png)
+![Norfair](https://i.imgur.com/Sms6h68.png)
 
 ### Kraid
 
-![Kraid](https://i.imgur.com/AeSo0kY.png)
+![Kraid](https://i.imgur.com/xKeN9yC.png)
 
 ### Ridley
 
-![Ridley](https://i.imgur.com/hd21wb6.png)
+![Ridley](https://i.imgur.com/E7a82QD.png)
 
 ### Tourian
 
-![Tourian](https://i.imgur.com/xi1U1Df.png)
+![Tourian](https://i.imgur.com/FDz8gi4.png)
 

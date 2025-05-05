@@ -16,19 +16,19 @@ GB, 1991
 
 ### Area 1
 
-![Area 1](https://i.imgur.com/aIKwicq.png)
+![Area 1](https://i.imgur.com/tYyvZmI.png)
 
 ### Area 2
 
-![Area 2](https://i.imgur.com/2JcnJGh.png)
+![Area 2](https://i.imgur.com/n7XuEjY.png)
 
 ### Area 3
 
-![Area 3](https://i.imgur.com/jqjxrSr.png)
+![Area 3](https://i.imgur.com/MTk9BMS.png)
 
 ### Area 5
 
-![Area 5](https://i.imgur.com/QKKaMhn.png)
+![Area 5](https://i.imgur.com/HxWLLwR.png)
 
 ### Omega Nest, Final Area
 
