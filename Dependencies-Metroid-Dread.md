@@ -58,7 +58,7 @@ Nintendo Switch, 2021
 
 ### Burenia
 
-![Burenia](https://i.imgur.com/UYSryDW.png)
+![Burenia](https://i.imgur.com/OSnD62h.png)
 
 ### Ferenia
 
