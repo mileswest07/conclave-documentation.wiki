@@ -6,7 +6,7 @@ Nintendo Switch, 2021
 
 ## Simplified Dependency Chart
 
-![Summarized dependency chart for Metroid Dread upgrades, major bosses, and keys](https://i.imgur.com/91Moki5.png)
+![Summarized dependency chart for Metroid Dread upgrades, major bosses, and keys](https://i.imgur.com/U0cx4GK.png)
 
 ## Dependency Maps, by area
 
@@ -58,7 +58,7 @@ Nintendo Switch, 2021
 
 ### Burenia
 
-![Burenia](https://i.imgur.com/H9iNs7N.png)
+![Burenia](https://i.imgur.com/UYSryDW.png)
 
 ### Ferenia
 
