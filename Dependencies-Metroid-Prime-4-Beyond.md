@@ -36,7 +36,7 @@ Switch 1 and 2, 2025
 
 ### Ice Belt
 
-![Ice Belt](https://i.imgur.com/E6ChFNv.png)
+![Ice Belt](https://i.imgur.com/J0PwDaD.png)
 
 ### Great Mines
 
