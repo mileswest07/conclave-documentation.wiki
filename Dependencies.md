@@ -28,6 +28,7 @@ Trademarked games:
 - Metroid Prime: Federation Force (3DS)
 - [Metroid: Samus Returns (3DS)](./Dependencies-Metroid-Samus-Returns)
 - [Metroid: Dread (Switch)](./Dependencies-Metroid-Dread)
+- [Metroid Prime 4: Beyond (Switch 1 and 2)](./Dependencies-Metroid-Prime-4-Beyond)
 
 Fangames and notable ROMhacks:
 

@@ -23,6 +23,7 @@
     - Metroid Prime: Hunters (NDS)
 - Metroid Prime 3: Corruption (Wii)
     - Metroid Prime: Federation Force (3DS)
+- Metroid Prime 4: Beyond (Switch 1 and 2)
 
 - The Legend of Zelda (NES)
 - Zelda II: The Adventure of Link (NES)
@@ -54,3 +55,4 @@
     - [Metroid Prime: Hunters (NDS)](./Dependencies-Metroid-Prime-Hunters)
 - [Metroid Prime 3: Corruption (Wii)](./Dependencies-Metroid-Prime-3-Corruption)
     - Metroid Prime: Federation Force (3DS)
+- [Metroid Prime 4: Beyond (Switch 1 and 2)](./Dependencies-Metroid-Prime-4-Beyond)
