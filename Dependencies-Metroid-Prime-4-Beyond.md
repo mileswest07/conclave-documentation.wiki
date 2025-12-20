@@ -24,24 +24,24 @@ Switch 1 and 2, 2025
 
 ### Sol Valley
 
-![Sol Valley](https://i.imgur.com/VqKZtfX.png)
+![Sol Valley](https://i.imgur.com/XjLbGDr.png)
 
 ### Volt Forge
 
-![Volt Forge](https://i.imgur.com/VqKZtfX.png)
+![Volt Forge](https://i.imgur.com/Swz2RTi.png)
 
 ### Flare Pool
 
-![Flare Pool](https://i.imgur.com/VqKZtfX.png)
+![Flare Pool](https://i.imgur.com/F0Bagqp.png)
 
 ### Ice Belt
 
-![Ice Belt](https://i.imgur.com/VqKZtfX.png)
+![Ice Belt](https://i.imgur.com/E6ChFNv.png)
 
 ### Great Mines
 
-![Great Mines](https://i.imgur.com/VqKZtfX.png)
+![Great Mines](https://i.imgur.com/SW6ErRT.png)
 
 ### Chrono Tower (Ground)
 
-![Chrono Tower, Ground](https://i.imgur.com/VqKZtfX.png)
+![Chrono Tower, Ground](https://i.imgur.com/x5D5EBt.png)
