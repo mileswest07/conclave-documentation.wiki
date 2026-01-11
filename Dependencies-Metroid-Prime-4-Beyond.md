@@ -40,7 +40,7 @@ Switch 1 and 2, 2025
 
 ### Great Mines
 
-![Great Mines](https://i.imgur.com/3zIow0W.png)
+![Great Mines](https://i.imgur.com/a0AnRJ5.png)
 
 ### Chrono Tower (Ground)
 
