@@ -4,9 +4,15 @@ GB, 1991
 
 ----
 
-## Simplified Dependency Chart
+## Simplified Dependency Charts
 
-![Dependency chart for Metroid II upgrades and major goals](https://i.imgur.com/pUBLTkZ.png)
+With all Metroid battles:
+
+![Dependency chart for Metroid II upgrades and major goals, including all Metroid battles](https://i.imgur.com/pUBLTkZ.png)
+
+Without every Metroid battle:
+
+![Dependency chart for Metroid II upgrades and major goals](https://i.imgur.com/JRoPduP.png)
 
 ## Dependency Maps, by area
 
