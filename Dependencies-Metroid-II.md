@@ -12,7 +12,7 @@ With all Metroid battles:
 
 Without every Metroid battle:
 
-![Dependency chart for Metroid II upgrades and major goals](https://i.imgur.com/JRoPduP.png)
+![Dependency chart for Metroid II upgrades and major goals](https://i.imgur.com/99frKSX.png)
 
 ## Dependency Maps, by area
 
