@@ -80,7 +80,7 @@ Wii, 2007
 
 #### Pirate Research
 
-![Pirate Homeworld - Pirate Research](https://i.imgur.com/PSBvx4P.png)
+![Pirate Homeworld - Pirate Research](https://i.imgur.com/i4p81HR.png)
 
 #### Pirate Mines
 

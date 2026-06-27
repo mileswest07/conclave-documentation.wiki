@@ -6,7 +6,13 @@
 
 ## Simplified Dependency Chart
 
-![Summarized dependency chart](https://i.imgur.com/R9Gl4VS.png)
+With all Metroid battles:
+
+![Dependency chart for Metroid: Samus Returns upgrades and major goals, including all Metroid battles](https://i.imgur.com/R9Gl4VS.png)
+
+Without every Metroid battle:
+
+![Dependency chart for Metroid: Samus Returns upgrades and major goals](https://i.imgur.com/u0fTK31.png)
 
 ## Dependency Maps, by area
 

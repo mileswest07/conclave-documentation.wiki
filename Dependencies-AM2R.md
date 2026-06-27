@@ -10,7 +10,13 @@ Milton Guasti (DoctorM64)
 
 ## Simplified Dependency Chart
 
-![Summary of item dependencies and Metroid encounters](https://i.imgur.com/4GVrsr7.png)
+With all Metroid battles:
+
+![Dependency chart for AM2R upgrades and major goals, including all Metroid battles](https://i.imgur.com/4GVrsr7.png)
+
+Without every Metroid battle:
+
+![Dependency chart for AM2R upgrades and major goals](https://i.imgur.com/vEhnVNs.png)
 
 ## Dependency Maps, by area
 

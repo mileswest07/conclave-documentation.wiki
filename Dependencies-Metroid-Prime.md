@@ -34,7 +34,7 @@ GCN, 2002
 
 ### Phendrana Drifts
 
-![Phendrana Drifts](https://i.imgur.com/Ih1mzTR.png)
+![Phendrana Drifts](https://i.imgur.com/5DWaYJo.png)
 
 ### Phazon Mines
 
