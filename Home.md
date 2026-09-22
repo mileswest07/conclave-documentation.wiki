@@ -37,6 +37,7 @@ Fangames and notable ROMhacks:
 - Metroid: The Threat Never Ends (by u/Kelly_Crystal)
 - Prime 2D (by Team SCU)
 - ZIIAOL (by Hoverbat)
+- Metroid Prime Origins (by Lv.4 WALL)
 
 ## Item Dependency Charts
 
@@ -70,4 +71,5 @@ Fangames and notable ROMhacks:
 - [Metroid: A New Galaxy (by u/Kelly_Crystal)](./Dependencies-Metroid-A-New-Galaxy)
 - Metroid: The Threat Never Ends (by u/Kelly_Crystal)
 - [Prime 2D (by Team SCU)](./Dependencies-Prime-2D)
+- [Metroid Prime Origins (by Lv.4 WALL)](./Dependencies-Metroid-Prime-Origins)
 
