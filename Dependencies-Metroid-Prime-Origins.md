@@ -26,7 +26,7 @@ Charts bellow currently covering v1.1.2
 
 #### Main
 
-![Chozo Ruins, Main](https://i.imgur.com/WSL2jwU.png)
+![Chozo Ruins, Main](https://i.imgur.com/BWTfDw5.png)
 
 #### Depths
 
